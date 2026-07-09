@@ -1,0 +1,40 @@
+# ─── Dependencias ────────────────────────────────────────────────────────────
+node_modules/
+dist/
+.npm/
+
+# ─── Playwright ───────────────────────────────────────────────────────────────
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.auth/
+
+# ─── Entornos (sensibles) ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.qa
+.env.staging
+.env.production
+# Mantener el ejemplo como referencia
+!.env.example
+
+# ─── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+
+# ─── TypeScript ───────────────────────────────────────────────────────────────
+*.tsbuildinfo

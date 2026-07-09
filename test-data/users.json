@@ -1,0 +1,44 @@
+[
+  {
+    "id": "standard_user",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "role": "customer",
+    "description": "Usuario estándar con acceso completo al catálogo"
+  },
+  {
+    "id": "locked_out_user",
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "role": "customer",
+    "description": "Usuario bloqueado — login debe fallar con mensaje de error"
+  },
+  {
+    "id": "problem_user",
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "role": "customer",
+    "description": "Usuario con bugs visuales intencionales para pruebas"
+  },
+  {
+    "id": "performance_glitch_user",
+    "username": "performance_glitch_user",
+    "password": "secret_sauce",
+    "role": "customer",
+    "description": "Usuario con latencia artificialmente alta"
+  },
+  {
+    "id": "error_user",
+    "username": "error_user",
+    "password": "secret_sauce",
+    "role": "customer",
+    "description": "Usuario que genera errores en operaciones específicas"
+  },
+  {
+    "id": "visual_user",
+    "username": "visual_user",
+    "password": "secret_sauce",
+    "role": "customer",
+    "description": "Usuario para pruebas de regresión visual"
+  }
+]

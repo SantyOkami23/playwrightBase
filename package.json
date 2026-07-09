@@ -1,0 +1,60 @@
+{
+  "name": "playwright-ts-automation-framework",
+  "version": "1.0.0",
+  "description": "Enterprise-grade test automation framework using Playwright + TypeScript (UI & API)",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=chromium-ui --reporter=html",
+    "test:ui:firefox": "playwright test --project=firefox-ui --reporter=html",
+    "test:ui:webkit": "playwright test --project=webkit-ui --reporter=html",
+    "test:ui:all": "playwright test --grep @ui --reporter=html",
+    "test:api": "playwright test --project=api --reporter=html",
+    "test:all": "playwright test --reporter=html",
+    "test:smoke": "playwright test --grep @smoke --reporter=html",
+    "test:regression": "playwright test --grep @regression --reporter=html",
+    "test:ci": "cross-env CI=true playwright test --reporter=html",
+    "test:debug": "cross-env PWDEBUG=1 playwright test",
+    "test:headed": "playwright test --headed --project=chromium-ui",
+    "test:trace": "playwright test --trace on",
+    "report": "playwright show-report",
+    "report:open": "playwright show-report playwright-report",
+    "codegen": "playwright codegen",
+    "install:browsers": "playwright install --with-deps",
+    "lint": "eslint . --ext .ts,.tsx --max-warnings 0",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,json,md}\"",
+    "type-check": "tsc --noEmit",
+    "clean": "rimraf playwright-report test-results"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.1",
+    "@types/node": "^18.19.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-playwright": "^1.6.2",
+    "prettier": "^3.3.2",
+    "rimraf": "^5.0.7",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "e2e",
+    "api-testing",
+    "page-object-model"
+  ],
+  "author": "SDET Team",
+  "license": "MIT"
+}
